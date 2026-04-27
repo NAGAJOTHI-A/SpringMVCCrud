@@ -11,7 +11,7 @@ import javax.persistence.Query;
 import sppringwebmvc.dto.Student;
 
 public class StudentDao {
-  EntityManagerFactory emf=Persistence.createEntityManagerFactory(null);
+  EntityManagerFactory emf=Persistence.createEntityManagerFactory("dev");
   EntityManager em=emf.createEntityManager();
   EntityTransaction et=em.getTransaction();
   

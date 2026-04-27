@@ -39,7 +39,7 @@ public class MyController {
 	}
 	
 	
-	//localhost:1234/springwebmvc/did/1
+   //localhost:1234/springwebmvc/did/1
    // public String deleteById(@PathVariable("id") long id) {
 	@RequestMapping("/did")
 	@ResponseBody
